@@ -6,7 +6,7 @@
 <header class="top"><div class="wrap"><a class="brand" href="../"><img src="../assets/logo-dark.svg" width="540" height="164" alt="Ironpath Studios"></a><nav aria-label="Main"><a href="../gravityswap/" aria-current=page>Gravity Swap</a><a href="../forgeway/">Forgeway</a><a href="../policies/">Policies</a><a href="../#contact">Contact</a></nav></div></header>
 <main id="main">
 <section id="challenge" hidden><div><svg  viewBox="18 18 84 90" role="img" aria-label="Flip, the cube from Gravity Swap"><rect x="25" y="29" width="70" height="75" rx="19" fill="#4b4a78"/><rect x="25" y="25" width="70" height="74" rx="19" fill="#f1f4ff"/><g fill="#fff" stroke="#6b6a93" stroke-width="2"><circle cx="46" cy="55" r="14"/><circle cx="77" cy="55" r="14"/></g><g fill="#17b4e8"><circle cx="49" cy="56" r="8"/><circle cx="80" cy="56" r="8"/></g><g fill="#1a1030"><circle cx="49" cy="56" r="4.6"/><circle cx="80" cy="56" r="4.6"/><circle cx="62" cy="79" r="4.5"/></g><g fill="#fff"><circle cx="46" cy="53" r="2.6"/><circle cx="77" cy="53" r="2.6"/></g><g fill="#ff9fc0"><circle cx="35" cy="72" r="4"/><circle cx="86" cy="72" r="4"/></g></svg><h1 id="h">Gravity Swap</h1><div class="big" id="n" hidden></div><p id="p"></p>
-<a class="go" id="go" href="#">Open the game</a><a class="get" id="get" href="https://play.google.com/store/apps/details?id=com.labib.gravityswap">Get the game, it is free</a>
+<a class="go" id="go" href="#">Open the game</a><a class="get" id="get" href="https://play.google.com/store/apps/details?id=com.ironpathstudios.gravityswap">Get the game, it is free</a>
 <small id="s">Don't have it yet? Install it first, then come back and tap the green button.</small></div></section>
 <div id="game"><div class="wrap gsh"><h1><span>Gravity</span><span>Swap</span></h1><p>One tap flips gravity. Ten seconds later, it doesn't. Try it here first, with one of the easier sets of rules.</p></div>
 <div class="toy"><div class="wrap say"><span id="rule" aria-live="polite">Tap, or press Space, to play</span><span id="far"></span></div><canvas id="toy" tabindex="0" role="img" aria-label="A small playable sample of Gravity Swap. Press Space to play."></canvas></div>
@@ -17,7 +17,7 @@
 </main>
 <script>
 (function(){
-var W=['Neon City', 'Crystal Caves', 'Lava Factory', 'Frozen Peaks', 'Space Station', 'Glitch World', 'Coral Deep', 'Sunset Dunes', 'Toxic Jungle', 'The Void', 'Sugar Rush', 'Storm Citadel', 'Ghost Manor', 'Dino Valley', 'Sky Islands', 'Blossom Temple', 'Pirate Cove', 'Retro Arcade', 'Toy Box', 'Mushroom Forest', 'Beat Street', 'Midnight Circus', 'Wizard Academy', 'Honey Hive', 'Rainbow Galaxy'],store='https://play.google.com/store/apps/details?id=com.labib.gravityswap',$=function(i){return document.getElementById(i)};
+var W=['Neon City', 'Crystal Caves', 'Lava Factory', 'Frozen Peaks', 'Space Station', 'Glitch World', 'Coral Deep', 'Sunset Dunes', 'Toxic Jungle', 'The Void', 'Sugar Rush', 'Storm Citadel', 'Ghost Manor', 'Dino Valley', 'Sky Islands', 'Blossom Temple', 'Pirate Cove', 'Retro Arcade', 'Toy Box', 'Mushroom Forest', 'Beat Street', 'Midnight Circus', 'Wizard Academy', 'Honey Hive', 'Rainbow Galaxy'],store='https://play.google.com/store/apps/details?id=com.ironpathstudios.gravityswap',$=function(i){return document.getElementById(i)};
 function name(s){try{s=decodeURIComponent(s)}catch(e){s=''}s=s.replace(/[^A-Za-z0-9 ._!-]/g,'').trim().slice(0,14);return s||'A friend'}
 function ghost(c){try{c=c.replace(/-/g,'+').replace(/_/g,'/');while(c.length%4)c+='=';var b=atob(c),k=function(i){return b.charCodeAt(i)},d=k(7)|k(8)<<8|k(9)<<16|k(10)<<24,l=k(11);return{map:k(1),dist:d,name:name(encodeURIComponent(b.substr(12,l)))}}catch(e){return null}}
 function show(){
@@ -26,7 +26,7 @@ function show(){
  else if(q[0]==='B'&&W[+q[1]]){ok=true;$('h').textContent=name(q[2]||'')+' dares you!';$('p').textContent='They beat the bonus level of '+W[+q[1]]+'. It is nearly impossible. Your turn.';$('go').textContent='I DARE'}
  else if(q[0]==='F'&&q[1]){ok=true;$('h').textContent=name(q[1])+' wants to play with you';$('p').textContent='Open the link in Gravity Swap and see each other on the leaderboard.';$('go').textContent='BE FRIENDS'}
  $('challenge').hidden=!ok;$('game').hidden=ok;document.title=ok?'Gravity Swap: you have been challenged':'Gravity Swap';if(!ok)return;scrollTo(0,0);
- $('go').href='intent://c/'+(ok?h:'')+'#Intent;scheme=gravityswap;package=com.labib.gravityswap;S.browser_fallback_url='+encodeURIComponent(store)+';end';
+ $('go').href='intent://c/'+(ok?h:'')+'#Intent;scheme=gravityswap;package=com.ironpathstudios.gravityswap;S.browser_fallback_url='+encodeURIComponent(store)+';end';
  if(!/Android/i.test(navigator.userAgent)){$('go').href=store;$('s').textContent='Gravity Swap is an Android game. Open this link on an Android phone to play.'}
 }
 addEventListener('hashchange',show);show();
